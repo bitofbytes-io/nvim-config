@@ -27,7 +27,7 @@ jobs:
       - name: Install Neovim 0.12
         env:
           # renovate: datasource=github-releases depName=neovim/neovim
-          NVIM_VERSION: v0.12.6
+          NVIM_VERSION: v0.13.0
         run: |
           curl --fail --location --retry 3 "https://github.com/neovim/neovim/releases/download/$NVIM_VERSION/nvim-linux-x86_64.tar.gz" -o "$RUNNER_TEMP/nvim.tar.gz"
           tar -xzf "$RUNNER_TEMP/nvim.tar.gz" -C "$RUNNER_TEMP"

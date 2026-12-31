@@ -19,5 +19,5 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           # renovate: datasource=github-releases depName=JohnnyMorganz/StyLua
-          version: v2.6.0
+          version: v2.7.0
           args: --check .
